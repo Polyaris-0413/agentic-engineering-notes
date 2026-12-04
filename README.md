@@ -2,13 +2,13 @@
 
 本项目记录了我当前的 vibe coding 配置及一些经验，可供大家参考。
 
-文档更新时间：2026-11-18
+文档更新时间：2026-12-4
 
 ## Agent 框架
 
 我需要一个轻量、稳定、且口碑经社区验证的 Agent；而 [Pi](https://pi.dev/) 的设计哲学满足了第一点，实际表现则满足了后两点。
 
-仓库地址：[earendil-works/pi](https://github.com/earendil-works/pi)
+项目地址：[earendil-works/pi](https://github.com/earendil-works/pi)
 
 ### 扩展
 
@@ -19,6 +19,7 @@ Pi 具备优秀的可定制性，你可以在[这里](https://pi.dev/packages)�
 | 扩展 | 功能 | 安装 |
 | --- | --- | --- |
 | `pi-web-access` | 提供网页搜索、内容提取和视频理解 | `pi install npm:pi-web-access` |
+| `pi-wipe` | 支持快速删除当前会话 | `pi install git:github.com/Polyaris-0413/pi-wipe`
 
 ## 模型
 
@@ -106,14 +107,14 @@ pi install git:github.com/obra/superpowers
 ### 文件
 
 ```markdown
-- 由 agent 生成的文件应分类存放在 `C:\Users\Administrator\ai_workspace` 路径下，另有明确指定存放路径的除外。
+- 由 agent 生成的文件应分类存放在 `C:\Users\Polyaris\ai_workspace` 路径下，另有明确指定存放路径的除外。
 
   > 生成文件无复用价值时，应在任务完成后立即删除。
 ```
 
 作用：避免文件存储过于分散，并防止留下临时文件。
 
-  > 使用该规则时，应将 `C:\Users\Administrator\ai_workspace` 替换为本机对应路径。
+  > 使用该规则时，应将 `C:\Users\Polyaris\ai_workspace` 替换为本机对应路径。
 
 ### 命令
 
