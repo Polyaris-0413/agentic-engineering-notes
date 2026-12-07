@@ -1,6 +1,6 @@
-# my-vibe-coding-notes
+# my-agentic-engineering-notes
 
-本项目记录了我当前的 vibe coding 配置及一些经验，可供大家参考。
+本项目记录了我当前的 agentic engineering 配置及一些经验，可供大家参考。
 
 文档更新时间：2026-12-4
 
