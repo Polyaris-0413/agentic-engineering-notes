@@ -1,4 +1,4 @@
-# my-agentic-engineering-notes
+# agentic-engineering-notes
 
 本项目记录了我当前的 agentic engineering 配置及一些经验，可供大家参考。
 
